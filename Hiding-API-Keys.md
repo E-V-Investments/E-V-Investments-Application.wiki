@@ -1,7 +1,7 @@
 Since our repo is public (and even if it was private), we need to employ practices to prevent sensitive inputs, such as API Keys, from appearing in our code base and commit history. We will be running our application in 
 * local environments (i.e. our personal laptops),
 * GitHub Action runners (GitHub-hosted), 
-* and eventually, in a cloud environment. 
+* and eventually, a cloud environment. 
 Because of this, the preferable solution is one that works seamlessly across almost any environment. I believe environment variables are such a solution.
 
 Accessing environment variables in a python script:
