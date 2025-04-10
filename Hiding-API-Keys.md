@@ -10,7 +10,7 @@ Accessing environment variables in a Python script:
 import os
 
 API_KEY = os.getenv("ALPACA_API_KEY")
-SECRET_KEY = os.getenv("ALPACA_SECRET_KEY")
+SECRET_KEY = os.getenv("ALPACA_API_SECRET_KEY")
 ```
 
 
@@ -18,13 +18,13 @@ Setting environment variables in a local environment:
 Windows Powershell
 ```
 $env:ALPACA_API_KEY="your-api-key"
-$env:ALPACA_SECRET_KEY="your-secret-key"
+$env:ALPACA_API_SECRET_KEY="your-secret-key"
 ```
 
 Mac/Linux
 ```
 export ALPACA_API_KEY="your-api-key"
-export ALPACA_SECRET_KEY="your-secret-key"
+export ALPACA_API_SECRET_KEY="your-secret-key"
 ```
 
 Setting environment variables for GitHub Actions:
@@ -49,6 +49,6 @@ jobs:
       - name: Run script with API keys
         env:
           ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
-          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          ALPACA_API_SECRET_KEY: ${{ secrets.ALPACA_API_SECRET_KEY }}
         run: python your_script.py
 ```
